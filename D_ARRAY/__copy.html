@@ -1,0 +1,45 @@
+import java.util.*;
+public class __copy {
+    
+    static void taking_input(int arr[], Scanner sc){  // takin_input
+        for(int i=0;i<arr.length;i++){
+            arr[i] = sc.nextInt();
+        }
+    }
+
+    static void print_array (int arr[]){  // print_array
+        System.out.println("your Array ___");
+        for(int i=0;i<arr.length;i++){
+            System.out.print(arr[i]+"  ");
+        }
+        System.out.println("\n");
+    }
+    
+    public static void main(String[] args) {     // main
+
+
+        System.out.println("\n\t HEADING  \n\n");
+
+        Scanner sc = new Scanner(System.in);
+        System.out.println("\n enter the size  = ");
+        int size = sc.nextInt();
+
+        int arr[] = new int [size];
+        System.out.println("\n enter elements of array __");
+
+        taking_input(arr, sc);
+
+        System.out.println();
+        
+        print_array(arr);
+
+        System.out.println();
+
+
+        
+
+
+
+    }
+    
+}

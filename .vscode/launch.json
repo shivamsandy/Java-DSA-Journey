@@ -1,0 +1,448 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "a_priority_queue",
+            "request": "launch",
+            "mainClass": "a_priority_queue",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "demo",
+            "request": "launch",
+            "mainClass": "demo",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "message",
+            "request": "launch",
+            "mainClass": "H__OOPS.oops_sort.learning.message",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "R_reverse",
+            "request": "launch",
+            "mainClass": "R_reverse",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "A_basicll",
+            "request": "launch",
+            "mainClass": "A_basicll",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "B_display",
+            "request": "launch",
+            "mainClass": "B_display",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "C_implementation",
+            "request": "launch",
+            "mainClass": "C_implementation",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "D_insert_at_END",
+            "request": "launch",
+            "mainClass": "D_insert_at_END",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "E_insert_at_BEGINNING",
+            "request": "launch",
+            "mainClass": "E_insert_at_BEGINNING",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "F_insert_at_INDEX",
+            "request": "launch",
+            "mainClass": "F_insert_at_INDEX",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "G_GET_at_INDEX",
+            "request": "launch",
+            "mainClass": "G_GET_at_INDEX",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "H_delete_at_index",
+            "request": "launch",
+            "mainClass": "H_delete_at_index",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "I_Nth_nodefrom_end",
+            "request": "launch",
+            "mainClass": "I_Nth_nodefrom_end",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "J_deleteFrom_end",
+            "request": "launch",
+            "mainClass": "J_deleteFrom_end",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "L_delete_middle",
+            "request": "launch",
+            "mainClass": "L_delete_middle",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "M_cycle_check",
+            "request": "launch",
+            "mainClass": "M_cycle_check",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "N_nodecycle",
+            "request": "launch",
+            "mainClass": "N_nodecycle",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "O_merge_linked_list",
+            "request": "launch",
+            "mainClass": "O_merge_linked_list",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "a_array_sum",
+            "request": "launch",
+            "mainClass": "a_array_sum",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "a_example",
+            "request": "launch",
+            "mainClass": "a_example",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "b_printing",
+            "request": "launch",
+            "mainClass": "b_printing",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "b_reverse",
+            "request": "launch",
+            "mainClass": "b_reverse",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "b_user_input",
+            "request": "launch",
+            "mainClass": "b_user_input",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "c_addition",
+            "request": "launch",
+            "mainClass": "c_addition",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "c_duplicates",
+            "request": "launch",
+            "mainClass": "c_duplicates",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "c_sum_of_array",
+            "request": "launch",
+            "mainClass": "c_sum_of_array",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "d_jagged_array",
+            "request": "launch",
+            "mainClass": "d_jagged_array",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "d_max",
+            "request": "launch",
+            "mainClass": "d_max",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "d_remove_duplicates",
+            "request": "launch",
+            "mainClass": "d_remove_duplicates",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "d_second_max",
+            "request": "launch",
+            "mainClass": "d_second_max",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "e_mising_num",
+            "request": "launch",
+            "mainClass": "e_mising_num",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "e_taking_input",
+            "request": "launch",
+            "mainClass": "e_taking_input",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "e_transpose",
+            "request": "launch",
+            "mainClass": "e_transpose",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "f_coping_an_array",
+            "request": "launch",
+            "mainClass": "f_coping_an_array",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "f_matrix_multiplication",
+            "request": "launch",
+            "mainClass": "f_matrix_multiplication",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "f_merge_two_sorted",
+            "request": "launch",
+            "mainClass": "f_merge_two_sorted",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "g_nofoccurance",
+            "request": "launch",
+            "mainClass": "g_nofoccurance",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "g_sort_arrayof_zero_ne",
+            "request": "launch",
+            "mainClass": "g_sort_arrayof_zero_ne",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "h_sorted",
+            "request": "launch",
+            "mainClass": "h_sorted",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "i_minimum",
+            "request": "launch",
+            "mainClass": "i_minimum",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "e_taking_input(1)",
+            "request": "launch",
+            "mainClass": "input.e_taking_input",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "j_sorting",
+            "request": "launch",
+            "mainClass": "j_sorting",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "k_find_middlelement",
+            "request": "launch",
+            "mainClass": "k_find_middlelement",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "k_prefix_sum",
+            "request": "launch",
+            "mainClass": "k_prefix_sum",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "k_target_sum",
+            "request": "launch",
+            "mainClass": "k_target_sum",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "l_prefix_sum2",
+            "request": "launch",
+            "mainClass": "l_prefix_sum2",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "l_target_sum_three",
+            "request": "launch",
+            "mainClass": "l_target_sum_three",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "m_finding_unique_element",
+            "request": "launch",
+            "mainClass": "m_finding_unique_element",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "n_first_repeat",
+            "request": "launch",
+            "mainClass": "n_first_repeat",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "o_LastRepeat",
+            "request": "launch",
+            "mainClass": "o_LastRepeat",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "p_minimum",
+            "request": "launch",
+            "mainClass": "p_minimum",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "q_swap",
+            "request": "launch",
+            "mainClass": "q_swap",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "r_sort_zero_one",
+            "request": "launch",
+            "mainClass": "r_sort_zero_one",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "s_sort_even_odd",
+            "request": "launch",
+            "mainClass": "s_sort_even_odd",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "t_square_sort",
+            "request": "launch",
+            "mainClass": "t_square_sort",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "temp",
+            "request": "launch",
+            "mainClass": "temp",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "u_reverse",
+            "request": "launch",
+            "mainClass": "u_reverse",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "v_prefix_sum",
+            "request": "launch",
+            "mainClass": "v_prefix_sum",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "w_sum_index",
+            "request": "launch",
+            "mainClass": "w_sum_index",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "x_ARRAY_LIST",
+            "request": "launch",
+            "mainClass": "x_ARRAY_LIST",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "x_ArrayAddition",
+            "request": "launch",
+            "mainClass": "x_ArrayAddition",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
+            "name": "y_ArrayAdditionWithReverse",
+            "request": "launch",
+            "mainClass": "y_ArrayAdditionWithReverse",
+            "projectName": "JAVA_b4f54e91"
+        }
+    ]
+}
