@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "k_is_Binary_tree_heap",
+            "request": "launch",
+            "mainClass": "k_is_Binary_tree_heap",
+            "projectName": "JAVA_b4f54e91"
+        },
+        {
+            "type": "java",
             "name": "a_priority_queue",
             "request": "launch",
             "mainClass": "a_priority_queue",
