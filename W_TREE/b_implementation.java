@@ -1,26 +1,6 @@
 public class b_implementation {
 
-    public static class node{
-        int val;
-        node left;
-        node right;
-        public node(int val){
-            this.val =val;
-        }
-    }
-    public static void display(node root){
-        if(root ==null) return;
-        System.out.print(root.val+"->");
-
-        // if(root.left !=null) System.out.print(root.left.val+"  ");
-        // if(root.right !=null) System.out.print(root.right.val +"  ");
-        System.out.println();
-
-        display(root.left);
-        display(root.right);
-
-
-    }
+ 
     public static void main(String[] args) {
 
         System.out.println("\n trees implementation \n");
@@ -38,8 +18,8 @@ public class b_implementation {
         node f = new node(8);
         b.left=f;   
         b.right =e;
-        System.out.println("preorder display");
-        display(root);
+        System.out.println("Tree");
+        node.display(root);
         
 
     }

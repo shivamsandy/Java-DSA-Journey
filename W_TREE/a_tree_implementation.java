@@ -6,7 +6,7 @@
 import java.util.LinkedList;
 import java.util.Queue;
 
-public class a_preordertree {
+public class a_tree_implementation {
     static class node{
         int data;
         node left;

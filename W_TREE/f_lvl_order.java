@@ -1,12 +1,12 @@
 public class f_lvl_order { 
-    public  static class node {
-        int val;
-        node right;
-        node left ;
-        node(int val){
-            this.val= val;
-        }
-    }
+    // public  static class node {
+    //     int val;
+    //     node right;
+    //     node left ;
+    //     node(int val){
+    //         this.val= val;
+    //     }
+    // }
     public static void display(node root){
             if(root == null) return;
             System.out.println(root.val);
@@ -33,7 +33,7 @@ public class f_lvl_order {
         b.left=f;   
         b.right =e;
         System.out.println("preorder display");
-        display(root);
+        node.display(root);
 
         System.out.println();
         int level = height(root);
@@ -47,7 +47,7 @@ public class f_lvl_order {
     }
     public static void nthLevel(node root,int n){
         if(root ==null)return;
-        if(n==1) System.out.println(root.val+" ");
+        if(n==1) System.out.print(root.val+" ");
         nthLevel(root.left, n-1);
         nthLevel(root.right, n-1);
     }

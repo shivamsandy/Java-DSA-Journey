@@ -27,16 +27,17 @@ public class P_HISTOGRAM{
         st.pop();
       }
       if(st.size()==0){
-        nse[i] = n;
+        nse[i] = n;   
       }else{
         nse[i] =st.peek();
       }
       st.push(i);
     }
     //  empty  the stack  
-    while(st.size()!=0){
-      st.pop();
-    }
+    st.clear();
+    // while(st.size()!=0){
+    //   st.pop();
+    // }
 
 
 

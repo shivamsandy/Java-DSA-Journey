@@ -1,13 +1,13 @@
 public class xxx_basic_format {
     
-    public  static class node {
-        int val;
-        node right;
-        node left ;
-        node(int val){
-            this.val= val;
-        }
-    }
+    // public  static class node {
+    //     int val;
+    //     node right;
+    //     node left ;
+    //     node(int val){
+    //         this.val= val;
+    //     }
+    // }
     public static void display(node root){
             if(root == null) return;
             System.out.println(root.val);
@@ -26,12 +26,12 @@ public class xxx_basic_format {
         node d = new node(5);
         a.left =c;
         a.right =d;
-        node e = new node(6);
-        node f = new node(7);
+        node e = new node(7);
+        node f = new node(6);
         b.left=f;   
         b.right =e;
         System.out.println("preorder display");
-        display(root);
+        node.display(root);
         }
     
 }

@@ -10,7 +10,7 @@
 
 import java.util.Stack;
 
-public class Q_min_stack {
+public static class Q_min_stack {
     Stack<Integer>  mainStack  =  new Stack<>();
     Stack<Integer>  MIN_Stack  =  new Stack<>();
 

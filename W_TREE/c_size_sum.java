@@ -23,8 +23,7 @@ public class c_size_sum {
         display_preorder(root.right);
     }
 
-    public static int size(node root){
-        
+    public static int size(node root){ 
         if(root==null) return 0;
         int size = 1 + size(root.left)+size(root.right);
 
