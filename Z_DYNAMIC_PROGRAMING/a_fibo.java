@@ -10,12 +10,16 @@ public class a_fibo {
         int dp[] =  new int[n+1];
         Arrays.fill(dp,-1);
 
+        
+
         System.out.println("fibo of "+n+ " with recur "+fibo_rec(n));
         System.out.println("fibo of "+n+ " with tabulation "+fibo_tab(n));
         System.out.println("fibo of "+n+ " with memoization "+fibo_memo(n ,dp));
 
 
-
+         for(int x  : dp){
+            System.out.print(x+" ");
+        }
 
     }
     public static int fibo_rec(int n){
@@ -45,9 +49,9 @@ public class a_fibo {
             return dp[n];
         }
 
-        dp[n] =  fibo_memo(n-1, dp) +fibo_memo(n-2, dp);
+        dp[n] =  fibo_memo(n-1, dp ) +fibo_memo(n-2, dp);
 
-        return dp[n];
+        return dp[n]; // yea line sab complete hone ke baad chlegi
     }
     
 

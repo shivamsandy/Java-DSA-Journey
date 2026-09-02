@@ -12,6 +12,12 @@ public class b_print_path {
 
   maze_path(1,1,rows,colm ,"");
 
+  int x  = a_maze_path.maze_path(1,1, rows, colm); //  no of paths
+  System.out.println(x);
+
+
+
+
     }
      static void maze_path(int sr,int sc, int er ,int ec ,String s){
 

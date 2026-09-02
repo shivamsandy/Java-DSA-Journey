@@ -1,13 +1,13 @@
 public class d_max_node {
-    public static class node{
-        int val;
-        node left;
-        node right;
+    // public static class node{
+    //     int val;
+    //     node left;
+    //     node right;
 
-        node(int val){
-            this.val =val;
-        }
-    }
+    //     node(int val){
+    //         this.val =val;
+    //     }
+    // }
 
     public static void display(node root){
         if(root == null)  return;
@@ -39,8 +39,11 @@ public class d_max_node {
         // node f = new node(7);
         // b.left=f;   
         b.right =e;
-System.out.println("trees nodes are ...");
-        display(root);
+        System.out.println("trees nodes are ...");
+        node.display(root);
         System.out.println("max  = "+max(root));
+
+
+
     }
 }

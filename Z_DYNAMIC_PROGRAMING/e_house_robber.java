@@ -19,7 +19,7 @@ public class e_house_robber {
 
 
     }
-    public static int By_recur(int arr[] ,int index){
+    public static int By_recur(int arr[] ,int index){ //  THIS GIVE YOU TLE
         if(index ==0){
             return arr[0];
         }
@@ -72,6 +72,28 @@ public class e_house_robber {
 
         return dp[n];
     }
+    public static int By_tabulation_0_based_indexing(int arr[]) {
+
+    int n = arr.length;
+
+    if (n == 0) return 0;
+    if (n == 1) return arr[0];
+
+    int dp[] = new int[n];
+
+    dp[0] = arr[0];
+    dp[1] = Math.max(arr[0], arr[1]);
+
+    for (int i = 2; i < n; i++) {
+
+        int pick = arr[i] + dp[i - 2];
+        int no_pick = dp[i - 1];
+
+        dp[i] = Math.max(pick, no_pick);
+    }
+
+    return dp[n - 1];
+}
  
     public static int By_space_optimized(int arr[]) {
 

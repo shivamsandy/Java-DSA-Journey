@@ -28,7 +28,7 @@ public class j_count_subset_withsumk {
 
     }
 
-    public static int counnt_subset(int arr[], int target, int index) {
+    public static int counnt_subset(int arr[], int target, int index) { // TLE
         if (target == 0) {
             return 1;
         }

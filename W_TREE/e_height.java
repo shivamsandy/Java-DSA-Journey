@@ -1,3 +1,5 @@
+import javax.swing.tree.TreeNode;
+
 public class e_height {
 
   
@@ -14,6 +16,21 @@ public class e_height {
             return 0;
         return 1 + Math.max(height(root.left), height(root.right));
     }
+
+
+    public static int height_(node root) {
+
+    if (root == null)
+        return 0;
+
+    int leftHeight = height(root.left);
+    int rightHeight = height(root.right);
+    
+
+    return 1 + Math.max(leftHeight, rightHeight);
+}
+
+
 
     public static int minimum(node root) {
         if (root == null)

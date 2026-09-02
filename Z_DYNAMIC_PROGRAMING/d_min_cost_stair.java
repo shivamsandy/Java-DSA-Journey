@@ -18,7 +18,7 @@ public class d_min_cost_stair {
         System.out.println(Min_cost_using_tabulation(cost));
         
     }
-    public static int Min_cost_using_rec(int n,int cost[]){
+    public static int Min_cost_using_rec(int n,int cost[]){ //TLE
         //base case
         if(n==0 || n==1){
             return 0;
@@ -42,8 +42,8 @@ public class d_min_cost_stair {
         if (dp[n] != -1)
             return dp[n];
 
-        int onestep = cost[n-1] +Min_cost_using_memoization(n-1,cost,dp);
-        int twostep = cost[n-2] +Min_cost_using_memoization(n-2, cost,dp);
+        int onestep = cost[n-1] + Min_cost_using_memoization(n-1,cost,dp);
+        int twostep = cost[n-2] + Min_cost_using_memoization(n-2, cost,dp);
         dp[n] = Math.min(onestep, twostep);
         return dp[n];
     }

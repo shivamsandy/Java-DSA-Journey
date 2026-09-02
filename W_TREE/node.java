@@ -1,11 +1,11 @@
 import java.util.LinkedList;
 import java.util.Queue;
 
-public class __node {  
+public class node {  
         int val;
-        node right;
         node left ;
-        __node(int val){
+        node right;
+        node(int val){
             this.val= val;
         } 
 

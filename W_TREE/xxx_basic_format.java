@@ -16,7 +16,7 @@ public class xxx_basic_format {
         }
     
         public static void main(String[] args) {
-             System.out.println("\n TREE \n");
+            System.out.println("\n TREE \n");
         node root = new node(1);    
         node a = new node(2);
         node b = new node(3);
@@ -30,8 +30,12 @@ public class xxx_basic_format {
         node f = new node(6);
         b.left=f;   
         b.right =e;
-        System.out.println("preorder display");
+        
         node.display(root);
+      
+         
+
+
         }
     
 }

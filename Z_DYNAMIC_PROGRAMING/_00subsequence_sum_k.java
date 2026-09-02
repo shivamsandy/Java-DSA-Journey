@@ -1,3 +1,5 @@
+// GFG  check if there exists a subsequence  with sum k 
+
 public class _00subsequence_sum_k {
     public static void main(String[] args) {
         int arr[] = {10,1,2,7,6,1,5};
